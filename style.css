@@ -1,0 +1,125 @@
+/* Navbar */
+    .navbar {
+      background: rgba(0, 0, 0, 0.85);
+    }
+    .navbar a {
+      color: #fff !important;
+      font-weight: 500;
+    }
+
+    /* Hero Section */
+    .carousel-item {
+      height: 100vh;
+      min-height: 500px;
+      background: no-repeat center center scroll;
+      background-size: cover;
+      position: relative;
+    }
+    .carousel-item::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .carousel-caption {
+      bottom: 40%;
+      z-index: 10;
+    }
+    .carousel-caption h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .carousel-caption p {
+      font-size: 1.2rem;
+    }
+
+    /* About Section */
+    .about {
+      padding: 80px 0;
+    }
+
+    /* Collection Section */
+    .collection {
+      padding: 80px 0;
+     }/*
+    .collection img {
+      border-radius: 15px;
+      transition: transform 0.3s ease;
+    } */
+    .collection img:hover {
+      transform: scale(1.05);
+    }
+    .collection img {
+  width: 100%;
+  height: 250px; /* ya apni pasand ki height */
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+
+    /* Blog Section */
+    /* .blog {
+      padding: 80px 0;
+      background: #f8f9fa;
+    }
+     .blog .card {
+      border: none;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      border-radius: 15px;
+    } 
+    .blog .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.blog .card {
+  flex: 1;
+  height: 100%;
+} */
+
+.blog .card {
+  border: none;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog .card-img-top.blog-img {
+  width: 100%;
+  height: 220px;       /* sab images equal height */
+  object-fit: cover;   /* image crop hogi, stretch nahi hogi */
+  border-radius: 12px;
+}
+
+.blog .card-body {
+  flex: 1;             /* body ko full height le lo */
+  display: flex;
+  flex-direction: column;
+}
+
+.blog .card-body .btn {
+  margin-top: auto;    /* button neeche fix ho jayega */
+}
+
+
+
+    /* Reviews Section */
+    .reviews {
+      padding: 80px 0;
+    }
+    .review-card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      min-height: 200px;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #fff;
+      padding: 20px 0;
+    }
